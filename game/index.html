@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonfall Menagerie — a beast-card duel</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0a0618; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game { display: block; touch-action: none; border-radius: 10px; box-shadow: 0 24px 80px rgba(0,0,0,.7); }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Moonfall Menagerie: summon illustrated beasts, combine pairs, trios and runs, and counter the Moonfall Keeper's telegraphed intent"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
